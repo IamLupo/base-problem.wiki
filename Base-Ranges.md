@@ -7,7 +7,7 @@ Base ranges are ranges where valid numbers exist for specific base.
 * Base 5: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%205/base%205.txt)
 
 ## Groups:
-If you watch the data there is a pattern in the data.
+If you watch the data there are groups in the data.
 
 #### base 3:
 * {0, 1}
