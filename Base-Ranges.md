@@ -15,4 +15,4 @@ If you watch the data there is a pattern in the data. The groups for base 3 are:
 * {81, 121}
 * {243, 364}
 * {729, 1093}
-
+* ...
