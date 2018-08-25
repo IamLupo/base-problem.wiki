@@ -7,7 +7,9 @@ When i was busy scanning different bases what has a collision i noticed groups.
 * Base 5: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%205/base%205.txt)
 
 ## Groups:
-If you watch the data there is a pattern in the data. The groups for base 3 are:
+If you watch the data there is a pattern in the data.
+
+#### base 3:
 * {9, 13}
 * {27, 40}
 * {81, 121}
