@@ -1,5 +1,4 @@
 # Base Ranges
-
 When i was busy scanning different bases what has a collision i noticed groups.
 
 ## Data:
@@ -7,8 +6,7 @@ When i was busy scanning different bases what has a collision i noticed groups.
 * Base 4: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%204/base%204.txt)
 * Base 5: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%205/base%205.txt)
 
-## Conclusion:
-
+## Groups:
 If you watch the data there is a pattern in the data. The groups for base 3 are:
 * {9, 13}
 * {27, 40}
