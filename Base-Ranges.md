@@ -1,5 +1,5 @@
 # Base Ranges
-When i was busy scanning different bases what has a collision i noticed groups.
+Base ranges are ranges where valid numbers exist for specific base. 
 
 ## Data:
 * Base 3: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%203/base%203.txt)
