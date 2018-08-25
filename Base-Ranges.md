@@ -6,8 +6,8 @@ Base ranges are ranges where valid numbers exist for specific base.
 * Base 4: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%204/base%204.txt)
 * Base 5: [Link](https://github.com/IamLupo/base-problem/blob/master/data/base%205/base%205.txt)
 
-## Groups:
-If you watch the data there are groups in the data.
+## Ranges:
+If you watch the data there are Ranges of number with valid values.
 
 #### base 3:
 * {0, 1}
@@ -38,3 +38,5 @@ If you watch the data there are groups in the data.
 * {3125, 3906}
 * {15625, 16406}
 * ...
+
+## Adding ranges
